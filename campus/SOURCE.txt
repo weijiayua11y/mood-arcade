@@ -1,0 +1,7 @@
+大学人格 NBTI
+https://github.com/ASTLIBRAanulis/nbti/tree/0806b0e8ddf6bf85b75e5289d00da39d2fd38c43
+index.html 内的 questions、typeData、calcScores、renderResult
+MIT 许可与原作者署名见同目录 LICENSE.txt。
+
+保留 20 题、9 种人格、选项加分与并列最高时随机抽取机制。最后一题的安慰页保留。
+独立制作界面，按原项目算法在本页计算。无注册、统计或推广。所有结果仅供娱乐。

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>声音小测</title>
+  <link rel="stylesheet" href="music.css">
+  <script src="music.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="label"><i aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i>声音小测</span>
+      <label class="volume">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6M19 5q6 7 0 14"/></svg>
+        <input type="range" min="0" max="100" value="38" id="volume" aria-label="本页音量">
+        <output for="volume" id="level">38%</output>
+      </label>
+    </header>
+    <main id="main"></main>
+    <p id="announce" class="sr" role="status" aria-live="polite"></p>
+    <footer>
+      <span>仅供娱乐 · 无需麦克风</span>
+      <details id="info"><summary>玩法与来源</summary><div id="about"></div></details>
+    </footer>
+    <noscript>请在浏览器中启用 JavaScript。</noscript>
+  </div>
+</body>
+</html>

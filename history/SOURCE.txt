@@ -1,0 +1,7 @@
+你像哪位历史人物
+https://github.com/Theater-ahyeon/chinese-historical-character-test/tree/8e07f6ee3fc12a9d8c34fe67f47ba192ad7f4590
+js/questions.js · js/characters.js · js/quiz.js · js/result.js
+MIT 许可与原作者署名见同目录 LICENSE.txt。
+
+保留原 20 题、30 名人物的六维分值、原有的 30 分封顶换算及余弦相似度排序。仅使用游戏中的人物名、时代和向量，不采用原传记、引语或历史事件。
+独立制作界面，按原项目算法在本页计算。无注册、统计或推广。所有结果仅供娱乐。

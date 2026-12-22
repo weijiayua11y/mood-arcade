@@ -1,4 +1,24 @@
+const paths={"meal": "spark/index.html?mode=meal", "history": "history/index.html", "outline": "geo/index.html?mode=outline", "seconds": "spark/index.html?mode=seconds", "burn": "burn/index.html", "pitch": "music/index.html?mode=pitch", "scales": "spark/index.html?mode=scales", "flags": "geo/index.html?mode=flags", "shade": "spark/index.html?mode=shade", "campus": "campus/index.html", "light": "spark/index.html?mode=light", "beat": "music/index.html?mode=rhythm", "capital": "geo/index.html?mode=capital", "ink": "spark/index.html?mode=ink", "backwards": "spark/index.html?mode=backwards", "coder": "coder/index.html", "flash": "spark/index.html?mode=flash", "grid": "spark/index.html?mode=grid"};
+const synonyms={"meal": "食品 营养 蛋白质 维生素 吃货", "history": "中国 古代 性格", "outline": "地图 地理", "seconds": "时间感知 计时", "burn": "打工人 职场 工作 性格", "pitch": "听力 声音 音高 音准 音乐", "scales": "推理 逻辑 数学 益智 脑力", "flags": "国旗 地理", "shade": "色差 色觉 辨色 颜色", "campus": "学生 大学生 校园 学校", "light": "反应力 手速 反应速度", "beat": "节拍 节奏 音乐 声音 听力", "capital": "城市 地理", "ink": "色词干扰 斯特鲁普 Stroop 注意力 颜色", "backwards": "倒序 数字 记忆力", "coder": "Python 程序员 代码 开发", "flash": "空间 记忆力 视觉", "grid": "数字 注意力 专注力 视觉"};
 const items=[
+["meal", "食物擂台", "黄瓜和西瓜，谁的水分占比高？", "知识问答", "10 题", "🥑"],
+["history", "你像哪位历史人物", "在 30 位历史人物中，找到和你最像的那位。", "人格趣测", "20 题", "🏯"],
+["outline", "看轮廓猜国家", "去掉地名，只留一圈边界线。", "知识问答", "10 题", "🗺️"],
+["seconds", "藏起来的秒表", "凭感觉掐准 3 秒、5 秒和 8 秒。", "感官挑战", "3 轮", "⏱️"],
+["burn", "班味人格 BURN", "你是周报文学家，还是工位隐形人？", "人格趣测", "20 题", "💼"],
+["pitch", "哪一声更高？", "连对两题，下一对音就更接近。", "感官挑战", "12 题", "🎧"],
+["scales", "水果天平", "从几组等式，推算出最后一盘有多重。", "动手挑战", "6 题", "⚖️"],
+["flags", "看国旗猜国家", "澳大利亚和新西兰的国旗，你能分清吗？", "知识问答", "10 题", "🚩"],
+["shade", "找出异色块", "一片同色里藏着一格例外。", "感官挑战", "10 轮", "🟪"],
+["campus", "大学人格 NBTI", "早八、选课、小组作业，你是哪一派？", "人格趣测", "20 题", "🎒"],
+["light", "反应有多快", "绿灯亮起就按下，看看你要几毫秒。", "感官挑战", "5 轮", "⚡"],
+["beat", "跟着敲一遍", "听一小段节奏，再把它敲出来。", "感官挑战", "6 轮", "🥁"],
+["capital", "首都登机牌", "一会儿猜首都，一会儿猜国家。", "知识问答", "10 题", "✈️"],
+["ink", "别被字骗了", "看到红色的“绿”，你会按哪一个？", "感官挑战", "12 题", "🖍️"],
+["backwards", "倒背如流", "数字消失后，你能倒着输入几位？", "动手挑战", "5 轮", "🧠"],
+["coder", "本命编程语言", "用你写代码的习惯，匹配一门语言。", "人格趣测", "15 题", "💻"],
+["flash", "方块快照", "看两秒，记住所有亮过的位置。", "动手挑战", "6 轮", "📸"],
+["grid", "舒尔特方格", "从 1 点到 25，看哪一段最费时间。", "动手挑战", "25 格", "🔢"],
 ['lab','科研人格 RBTI','点子王还是 PPT 大师？','科研趣测','27 题','🧪'],
 ['guessme','你真的了解我吗','你先选答案，再让朋友猜。','双人互动','6 题','🫶'],
 ['love','恋爱人格 FWTI','单身也能测你的恋爱风格。','人格趣测','32 题','💌'],
@@ -32,4 +52,3 @@ const items=[
 ['season','心里的季节','一年四季，最想在哪一季多待一会儿？','直觉快选','凭直觉','🍂'],
 ['path','下一条路','走到岔路口，试着顺从一次直觉。','直觉快选','凭直觉','🏕️']
 ];
-

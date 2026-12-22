@@ -1,0 +1,7 @@
+本命编程语言
+https://github.com/jinshuoli2006/programming-language-test/tree/316ae85d4cc9e40d9f8a0823d5aca89e499b1824
+app.js 内的 LANGUAGES、QUESTIONS、applyScores、getSortedScores
+MIT 许可与原作者署名见同目录 LICENSE.txt。
+
+保留 15 题和 17 门语言的权重与分数排序，同分按语言名称排列。
+独立制作界面，按原项目算法在本页计算。无注册、统计或推广。所有结果仅供娱乐。

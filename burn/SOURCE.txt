@@ -1,0 +1,7 @@
+班味人格 BURN
+https://github.com/wang-stares/banwei-personality/tree/29cc3e4307eea57f6bec762e09995607c1fd6502
+app.js · data.js
+MIT 许可与原作者署名见同目录 LICENSE.txt。
+
+原题按选项顺序计 2、1、0 分。四个维度各取五题，平分时按该维度最后一题判断。保留原 16 个类型的匹配与总分换算，订正一处标签错字。
+独立制作界面，按原项目算法在本页计算。无注册、统计或推广。所有结果仅供娱乐。

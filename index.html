@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f9ff"><meta name="description" content="32 种中文趣味测试。抽一颗扭蛋，试试科研人格、双人默契、气球挑战或汉兜。"><title>灵感扭蛋机 · 32 款趣味测试</title><link rel="stylesheet" href="home.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E🎲%3C/text%3E%3C/svg%3E"></head>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f9ff"><meta name="description" content="50 款中文趣味测试。测测班味、比比反应速度，或和朋友一起挑战食物擂台、国旗与地图。"><title>灵感扭蛋机 · 50 款趣味测试</title><link rel="stylesheet" href="home.css?v=50a"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E🎲%3C/text%3E%3C/svg%3E"></head>
 <body><svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
 <g id="capsule" stroke="#162246" stroke-width="3.6" stroke-linejoin="round"><circle r="39" fill="white"/><path d="M-39 0a39 39 0 0 0 78 0Q0 12 -39 0" fill="currentColor"/><path d="M-26 -15 Q-20 -26 -9 -28" stroke="#cdddff" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-12 -10v5 M11 -10v5 M-5 -7q5 6 10 0" stroke-linecap="round" fill="none"/></g>
 <path id="shine" d="M0 -22Q4 -3 20 0Q4 4 0 22Q-3 4 -20 0Q-4 -3 0 -22Z" stroke="#162246" stroke-width="3.5" fill="#fff"/>
@@ -6,7 +6,7 @@
 </defs></svg>
 <div id="home"><header><a href="index.html" class="logo"><svg viewBox="-43 -43 86 86"><use href="#capsule" transform="rotate(-23)" color="#ff735b"/></svg>灵感扭蛋机</a><div><button class="text" id="about">关于</button><button class="share" id="copy"><svg viewBox="0 0 24 24"><use href="#linkicon"/></svg>分享</button></div></header>
 <section class="hero">
-<div class="words"><span id="issue">灵感补给站　/　32 款测试</span><h1>今天，测点什么<span>？</span></h1><p>一个人找乐子，或拉上朋友比默契。</p>
+<div class="words"><span id="issue">共 50 款测试　·　本次新增 18 款</span><h1>今天，测点什么<span>？</span></h1><p>挑一款自己玩，也可以拉朋友来比一比。</p>
 <button id="draw"><svg viewBox="0 0 30 30" fill="#fff" stroke-width="2"><g transform="rotate(-16 15 15)"><rect x="4" y="4" width="22" height="22" rx="5"/><g fill="#293353"><circle cx="10" cy="10" r="2"/><circle cx="20" cy="20" r="2"/><circle cx="15" cy="15" r="2"/><circle cx="10" cy="20" r="2"/><circle cx="20" cy="10" r="2"/></g></g></svg>随机扭一颗</button></div>
 <svg class="art" aria-hidden="true" viewBox="0 0 470 315" fill="none">
 <ellipse cx="262" cy="292" rx="178" ry="14" fill="#f0af37"/>
@@ -23,10 +23,10 @@
 <use href="#capsule" transform="translate(80 151) rotate(-20) scale(.86)" color="#ff795e"/>
 <use href="#capsule" transform="translate(117 263) rotate(-8) scale(.78)" color="#70dfc4"/>
 </svg></section>
-<section class="tools"><nav id="tabs" aria-label="测试分类"></nav><label id="search"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.5"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="搜索测试" aria-label="搜索测试"></label></section>
+<section class="tools"><nav id="tabs" aria-label="测试分类"></nav><label id="search"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.5"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="搜索 50 款测试" aria-label="搜索测试"></label></section>
 <main id="list"></main><div id="empty" hidden>没有找到，试试“科研”或“双人”。 <button id="reset">清空搜索</button></div>
 <footer>结果仅供娱乐，不用于心理诊断。<button id="credits">来源与许可</button></footer></div>
-<section id="game" hidden><div class="bar"><button id="close"><span>⌂</span> 全部测试</button><strong id="game-name"></strong><button class="share" id="send"><svg viewBox="0 0 24 24"><use href="#linkicon"/></svg>分享</button></div><iframe id="frame" title="测试区" allow="clipboard-write; fullscreen" allowfullscreen></iframe></section>
+<section id="game" hidden><div class="bar"><button id="close"><span>⌂</span> 全部测试</button><strong id="game-name"></strong><button class="share" id="send"><svg viewBox="0 0 24 24"><use href="#linkicon"/></svg>分享</button></div><iframe id="frame" title="测试区" allow="clipboard-write; fullscreen; autoplay" allowfullscreen></iframe></section>
 <dialog id="dialog"><form method="dialog"><button aria-label="关闭" class="x">×</button></form><h2>关于灵感扭蛋机</h2><div id="intro"></div></dialog>
 <div id="msg" role="status" hidden></div>
-<script src="items.js"></script><script src="home.js"></script></body></html>
+<script src="items.js?v=50a"></script><script src="home.js?v=50a"></script></body></html>
