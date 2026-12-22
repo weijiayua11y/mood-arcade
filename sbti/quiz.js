@@ -509,5 +509,5 @@
       showPage("quiz");
     });
   }
-  init();
+  init(); window.sbtiIsReady=true;
 })();

@@ -22,7 +22,7 @@
                     <p>揭示27种科研人格，从CTRL-C到DRUNK</p>
                     <p>总有一款适合你的学术画像</p>
                 </div>
-                <button class="btn-primary" onclick="startTest()">开始测试</button>
+                <button class="btn-primary" onclick="startTest()" data-start disabled>正在加载题目…</button>
                 <div class="stats">
                     <p>🎯 基于科研圈真实场景设计，仅供娱乐</p>
                     <p>⏱️ 测试时间约5-8分钟</p>
@@ -124,7 +124,13 @@
     </div>
 
     <script src="./assets/js/data.js"></script>
-    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/script.js"></script><script>
+ (function(){
+   const b=document.querySelector('[data-start]');
+   if(typeof startTest==='function' && typeof questions!=='undefined'){b.textContent='开始测试'}else{b.textContent='重新加载题目';b.onclick=()=>location.reload()}
+   b.disabled=false
+ })()
+ </script>
     <script src="../html2canvas.js"></script>
 </body>
 </html>
