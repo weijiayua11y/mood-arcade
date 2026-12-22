@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RBTI科研人格测试 - 发现你的学术人格</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 首页 -->
+        <div id="home-page" class="page active">
+            <div class="hero">
+                <div class="eyebrow">
+                    <span>🔬</span>
+                    <span>科研圈专属人格测试</span>
+                </div>
+                <h1 class="title">MBTI已经过时<br>RBTI才是科研圈的快乐</h1>
+                <p class="subtitle">Research Behavioral Type Indicator</p>
+                <div class="description">
+                    <p>基于6大科研维度，27道精心设计的题目</p>
+                    <p>揭示27种科研人格，从CTRL-C到DRUNK</p>
+                    <p>总有一款适合你的学术画像</p>
+                </div>
+                <button class="btn-primary" onclick="startTest()">开始测试</button>
+                <div class="stats">
+                    <p>🎯 基于科研圈真实场景设计，仅供娱乐</p>
+                    <p>⏱️ 测试时间约5-8分钟</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 测试页面 -->
+        <div id="test-page" class="page">
+            <div class="test-card">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress"></div>
+                </div>
+                <div class="question-counter">
+                    <span id="current-question">1</span> / <span id="total-questions">27</span>
+                </div>
+                <div class="question-list" id="question-list"></div>
+                <div class="test-actions">
+                    <div class="hint" id="test-hint">请完成所有题目后提交</div>
+                    <div class="button-group">
+                        <button class="btn-secondary" onclick="backToHome()">返回首页</button>
+                        <button class="btn-primary" id="submit-btn" onclick="submitTest()" disabled>提交结果</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 结果页面 -->
+        <div id="result-page" class="page">
+            <div class="result-card">
+                <div class="result-layout">
+                    <!-- 左侧：图片展示区 -->
+                    <div class="result-left">
+                        <div class="poster-box" id="posterBox">
+                            <img id="posterImage" class="poster-image" alt="人格图片" />
+                            <div class="poster-caption" id="poster-caption">
+                                你的科研人格已生成
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 右侧：详细信息 -->
+                    <div class="result-right">
+                        <div class="type-box">
+                            <div class="type-kicker">你的科研人格类型</div>
+                            <h1 class="personality-type" id="result-type">CTRL-C</h1>
+                            <h2 class="personality-name" id="result-name">复制粘贴大师</h2>
+                            <div class="match-badge" id="match-badge">
+                                <span>🎯</span>
+                                <span>匹配度 95%</span>
+                            </div>
+                            <div class="personality-tags" id="result-tags"></div>
+                            
+                            <!-- 描述直接放在这里 -->
+                            <div class="type-desc-inline">
+                                <p id="result-description"></p>
+                            </div>
+                        </div>
+                        
+                        <div class="traits-box">
+                            <h3>六维科研画像</h3>
+                            <div id="result-traits"></div>
+                        </div>
+                        
+                        <!-- 优势与劣势 -->
+                        <div class="strength-box">
+                            <h3>💪 你的优势</h3>
+                            <ul id="result-strengths"></ul>
+                        </div>
+                        
+                        <div class="weakness-box">
+                            <h3>⚠️ 需要注意</h3>
+                            <ul id="result-weaknesses"></ul>
+                        </div>
+                        
+                        <!-- 建议 -->
+                        <div class="advice-box">
+                            <h3>💡 给你的建议</h3>
+                            <p id="result-advice"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="share-section" data-html2canvas-ignore="true">
+                    <button class="btn-primary" onclick="downloadImage()">
+                        <span>💾</span> 保存图片
+                    </button>
+                    <button class="btn-secondary" onclick="restartTest()">
+                        <span>🔄</span> 重新测试
+                    </button>
+                </div>
+                
+                <div class="footer-note">
+                    <p>💡 本测试基于科研圈真实场景设计，结果仅供参考和娱乐。科研路上，每个人都有自己独特的风格，没有绝对的对错。</p>
+                    <p>🔬 如果你觉得准，那是因为我们真的懂科研人；如果你觉得不准，那可能是你还没发现自己的另一面。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/data.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="../html2canvas.js"></script>
+</body>
+</html>

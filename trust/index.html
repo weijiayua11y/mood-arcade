@@ -1,0 +1,88 @@
+<!doctype>
+<html lang="zh-CN">
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+	<!-- TO TRANSLATE: "title", "description" -->
+	<title>信任的进化</title>
+	<meta name="description" content="an interactive guide to the game theory of why &amp; how we trust each other"/>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
+	<meta content="utf-8" http-equiv="encoding">
+	<meta charset="utf-8">
+	<link rel="icon" type="image/png" href="favicon.png">
+
+	
+	<link rel="stylesheet" href="css/slides.css">
+	<link rel="stylesheet" href="css/balloon.css">
+<link rel="stylesheet" href="css/layout.css"></head>
+<body>
+	<div id="rotate">横屏阅读更舒适</div><div id="preloader">载入中...</div> <!-- TRANSLATE THIS -->
+	<div style="display:none" id="main">
+		<div id="slideshow_container">
+			<div id="slideshow"></div>
+			<div id="scratcher"></div>
+		</div>
+	</div>
+	<div style="display:none" id="footer">
+		<div id="sound" sound="on" class="no-select" title="切换声音" tabindex="0" role="button" aria-label="切换声音">
+			<div id="sound_icon"></div>
+			<div id="sound_on"></div> <!-- TRANSLATE THIS -->
+			<div id="sound_off"></div> <!-- TRANSLATE THIS -->
+			<!-- IMHO icon is intuitive enough, no need for text -->
+		</div>
+		<div id="select"></div>
+
+		<div id="translations">约 30 分钟 · 可随时切换章节</div>
+
+	</div>
+
+
+<!-- Libraries -->
+<script src="js/lib/helpers.js"></script>
+<script src="js/offline-data.js"></script>
+<script>var c_ = {};</script>
+<script src="js/lib/minpubsub.src.js"></script>
+<script src="js/lib/q.js"></script>
+<script src="js/lib/pixi.min.js"></script>
+<script src="js/lib/howler.js"></script>
+<script>var createjs = window;</script>
+<script src="js/lib/tweenjs-0.6.2.min.js"></script>
+<script>Ticker.framerate=60; Ticker.paused=true;</script>
+<script src="js/layout.js"></script>
+
+<!-- Core Engine -->
+<script src="js/core/Loader.js"></script>
+<script src="js/core/Slideshow.js"></script>
+<script src="js/core/SlideSelect.js"></script>
+<script src="js/core/Button.js"></script>
+<script src="js/core/TextBox.js"></script>
+<script src="js/core/Words.js"></script>
+<script src="js/core/IncDecNumber.js"></script>
+<script src="js/core/Slider.js"></script>
+<script src="js/core/Scratcher.js"></script>
+<script src="js/core/Background.js"></script>
+<script src="js/core/ImageBox.js"></script>
+<script src="js/core/PayoffsUI.js"></script>
+
+<!-- Simulations -->
+<script src="js/sims/Splash.js"></script>
+<script src="js/sims/PD.js"></script>
+<script src="js/sims/Iterated.js"></script>
+<script src="js/sims/Tournament.js"></script>
+<script src="js/sims/SandboxUI.js"></script>
+
+<!-- Slides -->
+<script src="js/slides/0_Slides_Intro.js"></script>
+<script src="js/slides/1_Slides_OneOff.js"></script>
+<script src="js/slides/2_Slides_Iterated.js"></script>
+<script src="js/slides/3_Slides_Tournament.js"></script>
+<script src="js/slides/4_Slides_Evolution.js"></script>
+<script src="js/slides/5_Slides_Distrust.js"></script>
+<script src="js/slides/6_Slides_Noise.js"></script>
+<script src="js/slides/7_Slides_Sandbox.js"></script>
+<script src="js/slides/8_Slides_Conclusion.js"></script>
+<script src="js/slides/9_Slides_Credits.js"></script>
+
+<!-- Main Code -->
+<script src="js/main.js"></script>
+</body></html>

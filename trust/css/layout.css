@@ -1,0 +1,15 @@
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,.button #text{font-family:FuturaHandwritten,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}
+#main{position:absolute;left:50%;transform-origin:50% 50%}
+#footer{position:fixed;bottom:0;left:0}
+#translations{margin:0 auto;line-height:60px;font-size:15px;width:auto}
+#rotate{display:none}
+#sound{z-index:2;width:50px}
+a{color:#b13d3d;text-underline-offset:3px}
+.slider{touch-action:none}
+#select .dot{box-sizing:border-box;line-height:30px;vertical-align:middle;color:#fff;font-size:15px}
+#select .dot[selected]{color:#222}
+#select .dot:focus-visible,#sound:focus-visible{outline:2px solid #fbb}
+@media(max-width:640px){#select{width:calc(100% - 50px);margin-left:46px;padding-top:17px}#select .dot{width:min(7vw,29px);height:min(7vw,29px);line-height:min(7vw,29px);font-size:13px;margin:0 0.5vw}#sound{left:4px;transform:scale(.8)}}
+@media(max-height:499px){#footer{height:44px}#select{padding-top:7px}#sound{top:-3px;transform:scale(.75)}#translations{line-height:44px}}
+@media(max-width:720px) and (orientation:portrait){#rotate{display:block;position:fixed;bottom:90px;color:#777;text-align:center;width:100%;font-size:14px;z-index:5;pointer-events:none}}
